@@ -1,0 +1,14 @@
+tuple=(1,2,True,False,"A","Codingal")
+print(tuple)
+tuple2=(3,4,5,6,7)
+print(tuple2)
+tuple2[2]=False
+tuple3=(tuple+tuple2)
+tuple2=tuple2+(9,)
+print(tuple2)
+tuple1=(1,2,3,4,50,6739,28,50,45,50)
+print(tuple1.count(50))
+tuple4=(6,7,8,9,11,12,13,14,15,16,17)
+tuple4_slice=tuple4[3:5]
+print(tuple4_slice)
+print(tuple4[:6])
